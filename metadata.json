@@ -1,0 +1,6 @@
+{
+  "name": "Flashcard Fun",
+  "description": "An interactive English-Thai flashcard web application featuring 3D flip card animations, customizable vocabulary management, and LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
